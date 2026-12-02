@@ -9,10 +9,10 @@ pipeline {
     }
 
     environment {
-        AWS_REGION = 'eu-north-1'
-        AWS_ACCOUNT_ID = '887074880802'
+        AWS_REGION = 'ap-southeast-2'
+        AWS_ACCOUNT_ID = '876684242252'
 
-        ECR_REGISTRY = '887074880802.dkr.ecr.eu-north-1.amazonaws.com'
+        ECR_REGISTRY = '876684242252.dkr.ecr.ap-southeast-2.amazonaws.com'
 
         FRONTEND_REPO = 'supermarket-frontend'
         BACKEND_REPO = 'supermarket-backend'
